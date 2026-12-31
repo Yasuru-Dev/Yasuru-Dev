@@ -1,3 +1,10 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20There!%20I'm%20Prasindu%20👋&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;Code+%7C+Build+%7C+Deploy+%7C+Repeat+%F0%9F%94%81;Always+Learning+Something+New+%F0%9F%93%9A;Turning+Coffee+into+Code+%E2%98%95)](https://git.io/typing-svg)
+
+</div>
 <h1 align="center">Hi 👋, I'm Yasuru Dhanushka</h1>
 <h3 align="center">An enthusiastic developer and undergraduate student exploring different areas of tech.</h3>
 
